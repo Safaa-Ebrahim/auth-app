@@ -1,4 +1,4 @@
-# easygenerator-auth-app
+# auth-app
 
 Authentication demo with a React and TypeScript frontend and a NestJS backend.
 
